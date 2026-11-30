@@ -117,7 +117,7 @@ if ticket_status == "Confirmed" and payment_status == "Paid":
 elif ticket_status == "RAC":
  	print("Partial Seat Reservation Available")
 else:
- 	print("Booking Pending")'''
+ 	print("Booking Pending")
 
 # Lab 5
 
@@ -167,7 +167,40 @@ if (
    print("Passenger Name :", passenger_name)
    print("Reservation Status : Confirmed")
 else:
-   print("Reservation Failed")
+   print("Reservation Failed")'''
+
+#Lab 6
+
+total_seats = 5
+
+while total_seats > 0:
+    print("Seat Booked Successfully")
+    print("Remaining Seats:", total_seats - 1)
+    total_seats -= 1
+
+print("All Seats Are Filled")
+
+print("Available Seat Numbers:")
+
+for seat in range(1, 11):
+    print("Seat Number:", seat)
+
+total_seats = 5
+
+for booking in range(1, 10):
+
+    if booking > total_seats:
+        print("No Seats Available")
+        break
+
+    if booking == 3:
+        print("Checking Special Reservation")
+        continue
+
+    pass
+
+    print("Seat", booking, "Booked Successfully")
+    
 
 
 
